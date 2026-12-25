@@ -24,3 +24,6 @@ coverage.xml
 *.db
 *.sqlite3
 alembic/versions/*.pyc
+.env.*
+*.sqlite
+palm_logs.txt

@@ -10,3 +10,10 @@ knowledge/
 *.log
 *.sqlite
 mahadev_jyotish.db
+.env
+.env.*
+!.env.example
+.venv/
+*.db
+*.sqlite3
+palm_logs.txt
